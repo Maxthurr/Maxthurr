@@ -18,9 +18,6 @@
 # 📊 GitHub Stats:
 <div style="display: flex; flex-direction=row">
   <div>
-    <img src="https://nirzak-streak-stats.vercel.app/?user=Maxthurr&theme=dark&hide_border=false" />
-  </div>
-  <div>
     <img src="./profile/stats.svg" />
   </div>
   <div>
