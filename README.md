@@ -1,5 +1,5 @@
 # 💫 About Me:
-3rd year computer science student at EPITA, Paris, France.<br>Exchange student at Ewha Women's University, Seoul, South Korea during first semester of 2025.<br><br>Interested primarily in AI, software engineering, computer graphics.
+4th year computer science student at EPITA, Paris, France.<br>Exchange student at Ewha Women's University, Seoul, South Korea during first semester of 2025.<br><br>Interested primarily in AI, software engineering, computer graphics.
 
 ## 🚀 What I build
 
